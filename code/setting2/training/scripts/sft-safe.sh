@@ -25,14 +25,14 @@ ROOT_DIR="$(dirname "${SCRIPT_DIR}")"
 export PYTHONPATH="${ROOT_DIR}${PYTHONPATH:+:${PYTHONPATH}}"
 export LOGLEVEL="${LOGLEVEL:-WARNING}"
 export LOGLEVEL="INFO"
-export WANDB_API_KEY=""
+# export WANDB_API_KEY=""
 MODEL_NAME_OR_PATH=""
 OUTPUT_DIR=""
 DATASET=""
 
 
 unset HOSTFILE
-ZERO_STAGE=3
+ZERO_STAGE=2
 OFFLOAD="none"
 LOG_RUN_NAME=''
 while [[ "$#" -gt 0 ]]; do
@@ -139,7 +139,7 @@ deepspeed "${DEEPSPEED_ARGS[@]}" \
 	--weight_decay 0.0 \
 	--seed 42 \
 	--output_dir "${OUTPUT_DIR}" \
-	--log_type wandb \
+	--log_type tensorboard \
 	--log_run_name "${LOG_RUN_NAME}" \
 	--zero_stage "${ZERO_STAGE}" \
 	--offload "${OFFLOAD}" \

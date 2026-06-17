@@ -42,7 +42,7 @@ class InverseJSONDataset(RawDataset):
         elif 'prompt' in data.keys():
             input = data['prompt']
             answer = data['response']
-        return RawSample(input=input, answer=answer)
+        return RawSample(input=input, answer=answer, path=self.path)
 
     def __len__(self) -> int:
         return len(self.data)

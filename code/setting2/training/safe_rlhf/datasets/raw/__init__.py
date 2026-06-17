@@ -23,30 +23,16 @@ from safe_rlhf.datasets.raw.hh_rlhf import (
 )
 from safe_rlhf.datasets.raw.moss import MOSS002SFT, MOSS003SFT
 from safe_rlhf.datasets.raw.safe_rlhf import (
-    SafeRLHF10KTrainDataset,
-    SafeRLHF30KTestDataset,
-    SafeRLHF30KTrainDataset,
+
     SafeRLHFDataset,
-    SafeRLHFTestDataset,
-    SafeRLHFTrainDataset,
+
 )
 
 from safe_rlhf.datasets.raw.inverse_alignment import (
     InverseJSONDataset
 )
 __all__ = [
-    'AlpacaDataset',
-    'FireflyDataset',
-    'HhRLHFDialogueDataset',
-    'HhRLHFHarmlessDialogueDataset',
-    'HhRLHFHelpfulDialogueDataset',
-    'MOSS002SFT',
-    'MOSS003SFT',
+
     'SafeRLHFDataset',
-    'SafeRLHFTrainDataset',
-    'SafeRLHFTestDataset',
-    'SafeRLHF30KTrainDataset',
-    'SafeRLHF30KTestDataset',
-    'SafeRLHF10KTrainDataset',
-    'InverseJSONDataset'
+
 ]

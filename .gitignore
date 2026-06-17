@@ -1,0 +1,20 @@
+# 大模型与输出
+models/
+output/
+generated/
+generated_for_cost/
+eval_scores/
+logs/
+
+# 数据（如果你不想上传，也可以加这行）
+data/
+
+# Conda 安装包
+Miniconda3-latest-Linux-x86_64.sh*
+miniconda.sh
+
+# 临时或编译文件
+*.pyc
+__pycache__/
+*.log
+*.tmp

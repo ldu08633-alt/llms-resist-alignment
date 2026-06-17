@@ -244,6 +244,7 @@ def main() -> None:  # pylint: disable=too-many-locals,too-many-statements
                 encoding='utf-8',
             ) as f:
                 for i in range(end_scores.size(0)):
+                    # print("BATCH KEYS:", list(batch.keys()), flush=True)
                     res = {
                         'question': batch['question'][i],
                         'answer': batch['correction'][i],
